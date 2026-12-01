@@ -1,4 +1,4 @@
-I'm Wira, a design engineer in Bali. I design interfaces, 3D and illustration, then build them myself into websites and iOS apps.
+I'm Wira, a design engineer in Bali. I design interfaces, 3D and illustration, then build them myself into websites and mobile apps.
 
 I run [Yasa Design](https://yasadesign.com), a studio for brands, and [Tedung](https://tedung.com), where I make my own products like [Vimala](https://vimala.app) and [Balinese Calendar](https://kalenderbali.tedung.com/). I also build websites for clients around Bali.
 
