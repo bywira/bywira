@@ -4,4 +4,4 @@ I run [Yasa Design](https://yasadesign.com), a studio for brands, and [Tedung](h
 
 Most of my work lives in private repositories, so this page shows only part of it.
 
-[bywira.com](https://bywira.com) · [Instagram](https://www.instagram.com/igede.wirayasa/) · [Dribbble](https://dribbble.com/yasadesign) · [Email](mailto:yasadesign.work@gmail.com)
+[bywira.com](https://bywira.com) · [Instagram](https://www.instagram.com/igede.wirayasa/) · [Email](mailto:yasadesign.work@gmail.com)
